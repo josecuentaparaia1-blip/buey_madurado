@@ -1,7 +1,7 @@
 // src/components/Producto/ProductoList.tsx
 'use client';
 
-import { MenuItem } from '@/lib/menu';
+import { MenuItem } from '@/data/menu';
 
 interface ProductoListProps {
   productos: MenuItem[];
